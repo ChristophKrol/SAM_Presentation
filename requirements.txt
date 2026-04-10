@@ -1,0 +1,21 @@
+# SAM Demo Applications - Requirements
+# Install with: pip install -r requirements.txt
+
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+gradio>=4.0.0
+Pillow>=10.0.0
+scipy>=1.11.0
+
+# SAM (install separately from GitHub)
+# git clone https://github.com/facebookresearch/segment-anything.git
+# cd segment-anything && pip install -e .
+# Download checkpoint: https://dl.fbaipublicfiles.com/segment_anything/sam_vit_l_0b3195.pth
+
+# Text-to-Mask app (CLIPSeg)
+transformers>=4.30.0
+
+# Instance Segmentation app (YOLO)
+ultralytics>=8.0.0
